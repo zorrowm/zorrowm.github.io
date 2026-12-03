@@ -1,0 +1,1 @@
+var e=[{label:`浅色`,value:`light`},{label:`深色`,value:`dark`},{label:`纯白`,value:`white`},{label:`灰度`,value:`grayscale`},{label:`纯黑`,value:`black`}],t=[{label:`简体中文`,value:`zh-Hans`},{label:`繁體中文`,value:`zh-Hant`},{label:`English`,value:`en`}];export{e as n,t};
