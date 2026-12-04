@@ -1,7 +1,7 @@
 const SysConfig = {
   Pmtiles: {
     defaultUrl: "https://latest.protomaps.com/v4.pmtiles",
-    demoProxyUrl: "./basemap/v4.pmtiles",
+    demoProxyUrl: "https://latest.protomaps.com/v4.pmtiles",
     glyphsUrl: "https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf",
     spriteBaseUrl: "https://protomaps.github.io/basemaps-assets/sprites/v4",
     defaultTheme: "light",
